@@ -137,6 +137,7 @@ Some entries are marked as desktop- or engine-oriented (e.g. Unity, OpenGL); the
 - [webgl-workshop](https://github.com/stackgl/webgl-workshop) ⭐1.5k - The sequel to shader-school, teaching the WebGL API interactively.
 - [akella — WebGL Image Transitions](https://github.com/akella/webGLImageTransitions) ⭐498 - Source for a popular set of shader-driven image transition demos.
 - [WebGPU Ray Tracer](https://github.com/gnikoloff/webgpu-raytracer) ⭐192 - A real-time path tracer built on WebGPU compute shaders.
+- [GLSL Studies](https://github.com/gokayfem/glsl-studies) - Procedural WebGL2 shader studies with source and rendered examples of terrain, textiles, foliage, and optics.
 
 ## Shader Utilities
 
