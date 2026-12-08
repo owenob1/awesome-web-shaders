@@ -82,6 +82,7 @@ Some entries are marked as desktop- or engine-oriented (e.g. Unity, OpenGL); the
 - [react-postprocessing](https://github.com/pmndrs/react-postprocessing) ⭐1.9k - Declarative post-processing effects for React Three Fiber.
 - [maath](https://github.com/pmndrs/maath) ⭐1.4k - Math helpers (easing, buffers, noise) commonly used to drive shader uniforms.
 - [gl-react](https://github.com/gre/gl-react) ⭐3.0k - Bind fragment shaders to React components for images and effects.
+- [HorizonX Drops](https://github.com/Mdx2025/horizonx-drops) - React WebGL components (plasma orb, ember sun, glass loop) installable with the shadcn CLI.
 
 ### 2D & Creative Coding
 
