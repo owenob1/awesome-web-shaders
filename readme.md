@@ -242,6 +242,7 @@ Resources for making AI coding agents (Claude Code, Cursor, Copilot, and friends
 - [Physically Based Rendering in Filament](https://google.github.io/filament/Filament.html) - A thorough, free reference on physically based shading theory and math for real-time renderers.
 - [Beautiful Effects with WebGL Render Targets](https://blog.maximeheckel.com/posts/beautiful-and-mind-bending-effects-with-webgl-render-targets/) - Render targets and multi-pass effects for the web.
 - [Kinetic Typography with Three.js](https://tympanus.net/codrops/2020/06/02/kinetic-typography-with-three-js/) - A representative Codrops tutorial on shader-driven text.
+- [Rain on a car window, in a fragment shader](https://backbymorning.com/essays/rain-on-a-car-window-in-a-fragment-shader/) - Use spherical caps and screen-space derivatives to refract a scene through moving raindrops in GLSL.
 
 ## Learn
 
