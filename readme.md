@@ -61,7 +61,7 @@ Some entries are marked as desktop- or engine-oriented (e.g. Unity, OpenGL); the
 
 ### WebGPU
 
-- [wgpu-matrix](https://github.com/greggman/wgpu-matrix) ⭐488 - Fast matrix and vector math tuned for WebGPU and WGSL layouts.
+- [wgpu-matrix](https://github.com/greggman/wgpu-matrix) ⭐489 - Fast matrix and vector math tuned for WebGPU and WGSL layouts.
 - [webgpu-utils](https://github.com/greggman/webgpu-utils) ⭐320 - Helpers for uniform buffers, textures, and boilerplate around WebGPU.
 - [TypeGPU](https://github.com/software-mansion/TypeGPU) ⭐3.4k - Type-safe WebGPU with WGSL authored from TypeScript.
 - [use.gpu](https://usegpu.live/) - Declarative, reactive WebGPU rendering with live shader composition.
@@ -71,7 +71,7 @@ Some entries are marked as desktop- or engine-oriented (e.g. Unity, OpenGL); the
 
 - [three-custom-shader-material](https://github.com/FarazzShaikh/THREE-CustomShaderMaterial) ⭐1.4k - Extend Three.js's built-in materials with your own shader code instead of rewriting lighting.
 - [Three.js Shading Language (TSL)](https://github.com/mrdoob/three.js/wiki/Three.js-Shading-Language) - The node-based shading language that compiles to both GLSL and WGSL.
-- [postprocessing](https://github.com/pmndrs/postprocessing) ⭐3.1k - A performant, composable post-processing effect library for Three.js.
+- [postprocessing](https://github.com/pmndrs/postprocessing) ⭐3.2k - A performant, composable post-processing effect library for Three.js.
 - [lamina](https://github.com/pmndrs/lamina) ⭐1.1k - Build materials as a stack of layers without writing raw shader plumbing.
 - [three-shader-baker](https://github.com/FarazzShaikh/three-shader-baker) ⭐184 - Bake shader output to textures for performance.
 
@@ -97,19 +97,19 @@ Some entries are marked as desktop- or engine-oriented (e.g. Unity, OpenGL); the
 
 ### Engines
 
-- [Three.js](https://github.com/mrdoob/three.js) ⭐122k - The most popular web 3D library; `ShaderMaterial` is the standard way to run custom GLSL on the web.
+- [Three.js](https://github.com/mrdoob/three.js) ⭐123k - The most popular web 3D library; `ShaderMaterial` is the standard way to run custom GLSL on the web.
 - [Babylon.js](https://github.com/BabylonJS/Babylon.js) ⭐27k - A complete WebGL and WebGPU engine with rich custom-shader and node-material support.
 - [PlayCanvas Engine](https://github.com/playcanvas/engine) ⭐18k - A web graphics engine on WebGL 2, WebGPU, and WebXR, with compute-shader support.
 - [Orillusion](https://github.com/Orillusion/orillusion) ⭐5.2k - An open-source, WebGPU-first engine with a full material and shader pipeline.
 - [ClayGL](https://github.com/pissang/claygl) ⭐2.9k - A WebGL library for scalable Web3D applications with a modular shader system.
-- [Hilo3d](https://github.com/hiloteam/Hilo3d) ⭐666 - A 3D WebGL rendering engine with a GLSL material and shader system.
+- [Hilo3d](https://github.com/hiloteam/Hilo3d) ⭐668 - A 3D WebGL rendering engine with a GLSL material and shader system.
 - [Filament](https://github.com/google/filament) ⭐21k - A physically based renderer with a WebAssembly and WebGL backend and material system.
 
 ### Notable Experiences
 
 - [folio-2019](https://github.com/brunosimon/folio-2019) ⭐4.7k - Source for Bruno Simon's award-winning WebGL driving-game portfolio.
 - [my-room-in-3d](https://github.com/brunosimon/my-room-in-3d) ⭐4.5k - An interactive 3D room with baked lighting and custom shaders.
-- [infinite-world](https://github.com/brunosimon/infinite-world) ⭐647 - A procedurally generated, infinite world in WebGL with Three.js.
+- [infinite-world](https://github.com/brunosimon/infinite-world) ⭐648 - A procedurally generated, infinite world in WebGL with Three.js.
 
 ## Examples & Demos
 
@@ -135,26 +135,26 @@ Some entries are marked as desktop- or engine-oriented (e.g. Unity, OpenGL); the
 - [Orillusion WebGPU Samples](https://github.com/Orillusion/orillusion-webgpu-samples) ⭐267 - Standalone, basic WebGPU samples from the Orillusion team.
 - [shader-school](https://github.com/stackgl/shader-school) ⭐4.4k - A workshopper teaching GLSL shaders and graphics programming from the terminal.
 - [webgl-workshop](https://github.com/stackgl/webgl-workshop) ⭐1.5k - The sequel to shader-school, teaching the WebGL API interactively.
-- [akella — WebGL Image Transitions](https://github.com/akella/webGLImageTransitions) ⭐499 - Source for a popular set of shader-driven image transition demos.
-- [WebGPU Ray Tracer](https://github.com/gnikoloff/webgpu-raytracer) ⭐192 - A real-time path tracer built on WebGPU compute shaders.
+- [akella — WebGL Image Transitions](https://github.com/akella/webGLImageTransitions) ⭐500 - Source for a popular set of shader-driven image transition demos.
+- [WebGPU Ray Tracer](https://github.com/gnikoloff/webgpu-raytracer) ⭐193 - A real-time path tracer built on WebGPU compute shaders.
 
 ## Shader Utilities
 
-- [Lygia](https://github.com/patriciogonzalezvivo/lygia) ⭐3.6k - A granular, cross-language (GLSL/WGSL/HLSL) shader library of reusable functions; the modern standard.
+- [Lygia](https://github.com/patriciogonzalezvivo/lygia) ⭐3.7k - A granular, cross-language (GLSL/WGSL/HLSL) shader library of reusable functions; the modern standard.
 - [glsl-noise](https://github.com/hughsk/glsl-noise) ⭐404 - Classic, simplex, and periodic noise functions as importable GLSL modules.
 - [webgl-noise](https://github.com/stegu/webgl-noise) ⭐611 - Ashima Arts' well-known, dependency-free noise implementations.
 - [glNoise](https://github.com/FarazzShaikh/glNoise) ⭐257 - GLSL noise functions with an easy JavaScript API for WebGL.
 - [glsl-easings](https://github.com/glslify/glsl-easings) ⭐468 - Robert Penner's easing equations ported to GLSL.
 - [glsl-blend](https://github.com/jamieowen/glsl-blend) ⭐1.1k - Photoshop-style blend modes as GLSL functions.
-- [glsl-fast-gaussian-blur](https://github.com/Experience-Monks/glsl-fast-gaussian-blur) ⭐752 - An optimized single-pass separable Gaussian blur for GLSL.
-- [glsl-film-grain](https://github.com/mattdesl/glsl-film-grain) ⭐212 - Animated film-grain noise as a GLSL module.
+- [glsl-fast-gaussian-blur](https://github.com/Experience-Monks/glsl-fast-gaussian-blur) ⭐753 - An optimized single-pass separable Gaussian blur for GLSL.
+- [glsl-film-grain](https://github.com/mattdesl/glsl-film-grain) ⭐214 - Animated film-grain noise as a GLSL module.
 - [glsl-lut](https://github.com/mattdesl/glsl-lut) ⭐185 - Apply color-grading lookup tables in a GLSL shader.
 - [glsl-atmosphere](https://github.com/wwwtyro/glsl-atmosphere) ⭐635 - Rayleigh and Mie atmospheric scattering as a GLSL function.
 - [glsl-sdf-primitives](https://github.com/marklundin/glsl-sdf-primitives) ⭐207 - Signed-distance-field primitives for raymarching in GLSL.
 - [glslify](https://github.com/glslify/glslify) ⭐2.3k - A module system for GLSL that enables the npm ecosystem above.
 - [glsl-hsv2rgb](https://github.com/hughsk/glsl-hsv2rgb) ⭐30 - Compact color-space conversion helpers for shaders.
-- [tsl-textures](https://github.com/boytchev/tsl-textures) ⭐299 - A collection of procedural textures written in Three.js Shading Language.
-- [shader-park-core](https://github.com/shader-park/shader-park-core) ⭐834 - A JavaScript library for authoring real-time 2D and 3D SDF shaders.
+- [tsl-textures](https://github.com/boytchev/tsl-textures) ⭐302 - A collection of procedural textures written in Three.js Shading Language.
+- [shader-park-core](https://github.com/shader-park/shader-park-core) ⭐836 - A JavaScript library for authoring real-time 2D and 3D SDF shaders.
 
 ## Tools
 
@@ -167,7 +167,7 @@ Some entries are marked as desktop- or engine-oriented (e.g. Unity, OpenGL); the
 ### Debuggers & Inspectors
 
 - [Spector.js](https://github.com/BabylonJS/Spector.js) ⭐1.6k - Capture and inspect every WebGL draw call, uniform, and shader.
-- [WebGPU Inspector](https://github.com/brendan-duncan/webgpu_inspector) ⭐387 - A browser extension for debugging WebGPU commands and shaders.
+- [WebGPU Inspector](https://github.com/brendan-duncan/webgpu_inspector) ⭐389 - A browser extension for debugging WebGPU commands and shaders.
 
 ### Compilers & Transpilers
 
@@ -177,8 +177,8 @@ Some entries are marked as desktop- or engine-oriented (e.g. Unity, OpenGL); the
 - [shaderc](https://github.com/google/shaderc) ⭐2.2k - Tools and libraries for compiling GLSL and HLSL to SPIR-V.
 - [glsl-optimizer](https://github.com/aras-p/glsl-optimizer) ⭐1.8k - Optimize and shrink GLSL for production payloads.
 - [Shader Minifier](https://github.com/laurentlb/shader-minifier) ⭐589 - Minify and obfuscate GLSL or HLSL, popular in the demoscene.
-- [glslx](https://github.com/evanw/glslx) ⭐448 - A GLSL type checker, formatter, and minifier for WebGL.
-- [wgsl-analyzer](https://github.com/wgsl-analyzer/wgsl-analyzer) ⭐744 - Language-server tooling (autocomplete, diagnostics) for WGSL.
+- [glslx](https://github.com/evanw/glslx) ⭐449 - A GLSL type checker, formatter, and minifier for WebGL.
+- [wgsl-analyzer](https://github.com/wgsl-analyzer/wgsl-analyzer) ⭐745 - Language-server tooling (autocomplete, diagnostics) for WGSL.
 - [WESL](https://github.com/wgsl-tooling-wg/wesl-js) ⭐50 - A linker that adds imports and conditional compilation to WGSL.
 
 ### Node & Visual Editors
@@ -192,9 +192,9 @@ Resources for making AI coding agents (Claude Code, Cursor, Copilot, and friends
 
 ### Agent Skills & Rules
 
-- [threejs-skills](https://github.com/CloudAI-X/threejs-skills) ⭐5.5k - Ten Claude Code skills for Three.js, including dedicated GLSL shader and post-processing skills.
+- [threejs-skills](https://github.com/CloudAI-X/threejs-skills) ⭐5.8k - Ten Claude Code skills for Three.js, including dedicated GLSL shader and post-processing skills.
 - [webgpu-claude-skill](https://github.com/dgreenheck/webgpu-claude-skill) ⭐1.3k - A Claude Code skill and Cursor ruleset for WebGPU, TSL, WGSL, compute, and post-processing.
-- [three-agent-skills](https://github.com/emalorenzo/three-agent-skills) ⭐86 - Multi-platform rules for Three.js and R3F with GLSL and TSL shader best practices.
+- [three-agent-skills](https://github.com/emalorenzo/three-agent-skills) ⭐89 - Multi-platform rules for Three.js and R3F with GLSL and TSL shader best practices.
 - [r3f-skills](https://github.com/EnzeD/r3f-skills) ⭐140 - A pack of React Three Fiber agent skills, including a dedicated shader-material skill.
 - [procedural-clouds-threejs](https://github.com/CK42BB/procedural-clouds-threejs) ⭐52 - A skill teaching WebGPU raymarched volumetric clouds with a WebGL 2 fallback.
 - [Claude Code Skill for Three.js WebGPU and TSL](https://threejsroadmap.com/blog/claude-code-skill-for-threejs-webgpu-and-tsl-development) - A walkthrough for setting up and using an agent skill for WebGPU and TSL.
@@ -314,7 +314,7 @@ Resources for making AI coding agents (Claude Code, Cursor, Copilot, and friends
 - [Mathematics for 3D Game Programming and Computer Graphics](https://mathfor3dgameprogramming.com/) - Eric Lengyel's thorough math foundation for graphics programming.
 - [GPU Pro / GPU Zen](https://www.realtimerendering.com/resources/shaderx/) - Wolfgang Engel's edited anthologies of advanced, production-proven rendering techniques.
 - [3D Math Primer for Graphics and Game Development](https://ianparberry.com/books/3dmathprimer/) - Dunn and Parberry's accessible guide to vectors, matrices, and transforms.
-- [Real-Time 3D Graphics with WebGL 2](https://github.com/PacktPublishing/Real-Time-3D-Graphics-with-WebGL-2) ⭐272 - Ghayour and Cantor's example-driven WebGL 2 book, with its full code repository.
+- [Real-Time 3D Graphics with WebGL 2](https://github.com/PacktPublishing/Real-Time-3D-Graphics-with-WebGL-2) ⭐273 - Ghayour and Cantor's example-driven WebGL 2 book, with its full code repository.
 - [Game Engine Architecture](https://www.gameenginebook.com/) - Jason Gregory's industry-standard book, including GPU and rendering-engine chapters.
 
 ## Papers & Course Notes
